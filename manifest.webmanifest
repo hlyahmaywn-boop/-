@@ -1,0 +1,18 @@
+{
+  "name": "گل یا پوچ — مدیریت کارت‌های دیجیتال",
+  "short_name": "گل یا پوچ",
+  "description": "برنامه‌ی مدیریت کارت‌های دیجیتال بازی حضوری گل یا پوچ",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#060a1c",
+  "theme_color": "#0a1230",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
